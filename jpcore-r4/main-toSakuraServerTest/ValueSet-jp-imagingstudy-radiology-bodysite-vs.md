@@ -1,4 +1,4 @@
-# JP Core ImagingStudy Radiology BodySite ValueSet - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core ImagingStudy Radiology BodySite ValueSet - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/ValueSet/JP_ImagingStudy_Radiology_BodySite_VS
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_ImagingStudy_Radiology_BodySite_VS
 * **項目**: *Title*
@@ -58,7 +58,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "jp-imagingstudy-radiology-bodysite-vs",
   "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_ImagingStudy_Radiology_BodySite_VS",
-  "version" : "1.2.0",
+  "version" : "1.2.0-test",
   "name" : "JP_ImagingStudy_Radiology_BodySite_VS",
   "title" : "JP Core ImagingStudy Radiology BodySite ValueSet",
   "status" : "active",

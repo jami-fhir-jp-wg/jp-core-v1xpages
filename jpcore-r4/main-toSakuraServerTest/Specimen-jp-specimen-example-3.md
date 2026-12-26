@@ -1,4 +1,4 @@
-# JP Core Specimen Example 検体材料（喀痰） - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Specimen Example 検体材料（喀痰） - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

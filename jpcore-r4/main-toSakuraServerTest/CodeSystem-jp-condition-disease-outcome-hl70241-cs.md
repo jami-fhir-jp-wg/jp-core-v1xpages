@@ -1,4 +1,4 @@
-# JP Core Condition Disease Outcome HL7 Table 0241 - Patient Outcome CodeSystem - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Condition Disease Outcome HL7 Table 0241 - Patient Outcome CodeSystem - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/CodeSystem/HL70241
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_ConditionDieaseOutcomeHL70241_CS
 * **項目**: *Title*
@@ -37,7 +37,7 @@ HL7表0241-Patient Outcome コードシステム
   "resourceType" : "CodeSystem",
   "id" : "jp-condition-disease-outcome-hl70241-cs",
   "url" : "http://jpfhir.jp/fhir/core/CodeSystem/HL70241",
-  "version" : "1.2.0",
+  "version" : "1.2.0-test",
   "name" : "JP_ConditionDieaseOutcomeHL70241_CS",
   "title" : "JP Core Condition Disease Outcome HL7 Table 0241 - Patient Outcome CodeSystem",
   "status" : "active",

@@ -1,4 +1,4 @@
-# JP Core Observation DentalOral eCS Example 口腔診査結果（診療情報提供書用） - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Observation DentalOral eCS Example 口腔診査結果（診療情報提供書用） - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

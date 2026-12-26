@@ -1,4 +1,4 @@
-# JP Core Observation Endoscopy Example 所見（大きさ 長径５（ｍｍ）） - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Observation Endoscopy Example 所見（大きさ 長径５（ｍｍ）） - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

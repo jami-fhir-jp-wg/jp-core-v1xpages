@@ -1,4 +1,4 @@
-# JP Core DiagnosticReport Radiology Example 放射線読影レポート - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core DiagnosticReport Radiology Example 放射線読影レポート - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

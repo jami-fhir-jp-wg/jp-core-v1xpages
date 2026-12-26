@@ -1,4 +1,4 @@
-# jp-medicationusagejamiadditional-namingsystem - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# jp-medicationusagejamiadditional-namingsystem - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/NamingSystem/jp-medicationusagejamiadditional-namingsystem
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_MedicationUsageJAMIAdditional_NamingSystem
 * **項目**: *Status*
@@ -25,7 +25,7 @@ JP Core MedicationUsage JAMI Additional NamingSystem JAMI用法コード表ー�
 | | |
 | :--- | :--- |
 | Defining URL | http://jpfhir.jp/fhir/core/NamingSystem/jp-medicationusagejamiadditional-namingsystem |
-| Version | 1.2.0 |
+| Version | 1.2.0-test |
 | Name | JP_MedicationUsageJAMIAdditional_NamingSystem |
 | Status | active |
 | Definition | JP Core MedicationUsage JAMI Additional NamingSystem JAMI用法コード表ー８桁補足用法コード |
@@ -61,7 +61,7 @@ JP Core MedicationUsage JAMI Additional NamingSystem JAMI用法コード表ー�
     },
     {
       "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.version",
-      "valueString" : "1.2.0"
+      "valueString" : "1.2.0-test"
     }
   ],
   "name" : "JP_MedicationUsageJAMIAdditional_NamingSystem",

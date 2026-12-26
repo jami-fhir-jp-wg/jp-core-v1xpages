@@ -1,4 +1,4 @@
-# JP Core Practitioner Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Practitioner Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/StructureDefinition/JP_Practitioner
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_Practitioner
 * **項目**: *Title*
@@ -165,7 +165,7 @@ GET [base]/Practitioner?name=山田
   "resourceType" : "StructureDefinition",
   "id" : "jp-practitioner",
   "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Practitioner",
-  "version" : "1.2.0",
+  "version" : "1.2.0-test",
   "name" : "JP_Practitioner",
   "title" : "JP Core Practitioner Profile",
   "status" : "active",

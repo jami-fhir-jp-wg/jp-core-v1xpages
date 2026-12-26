@@ -1,4 +1,4 @@
-# JP_DocumentReference - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP_DocumentReference - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/StructureDefinition/JP_DocumentReference
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_DocumentReference
 * **項目**: *Status*
@@ -45,7 +45,7 @@ Other representations of profile: [CSV](StructureDefinition-jp-documentreference
   "resourceType" : "StructureDefinition",
   "id" : "jp-documentreference",
   "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_DocumentReference",
-  "version" : "1.2.0",
+  "version" : "1.2.0-test",
   "name" : "JP_DocumentReference",
   "status" : "active",
   "date" : "2024-12-30",

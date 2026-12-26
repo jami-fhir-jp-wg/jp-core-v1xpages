@@ -1,4 +1,4 @@
-# JP Core Observation DentalOral Tooth Treatment Condition Example 口腔診査結果３（現存歯の処置状態） - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Observation DentalOral Tooth Treatment Condition Example 口腔診査結果３（現存歯の処置状態） - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

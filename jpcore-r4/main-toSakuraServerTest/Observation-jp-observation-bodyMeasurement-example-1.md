@@ -1,4 +1,4 @@
-# JP Core Observation BodyMeasurement Example 身体計測（体重） - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Observation BodyMeasurement Example 身体計測（体重） - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

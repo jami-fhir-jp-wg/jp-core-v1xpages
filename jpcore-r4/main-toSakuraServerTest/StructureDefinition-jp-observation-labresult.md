@@ -1,4 +1,4 @@
-# JP Core Observation LabResult Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Observation LabResult Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_LabResult
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_Observation_LabResult
 * **項目**: *Title*
@@ -242,7 +242,7 @@ ObservationリソースのOperation一覧の定義はユースケースに依存
   "resourceType" : "StructureDefinition",
   "id" : "jp-observation-labresult",
   "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_LabResult",
-  "version" : "1.2.0",
+  "version" : "1.2.0-test",
   "name" : "JP_Observation_LabResult",
   "title" : "JP Core Observation LabResult Profile",
   "status" : "active",

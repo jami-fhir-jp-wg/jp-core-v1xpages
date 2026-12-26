@@ -1,4 +1,4 @@
-# JP Core Medication Dosage RateComment Extension - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Medication Dosage RateComment Extension - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationDosage_RateComment
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_MedicationDosage_RateComment
 * **項目**: *Title*
@@ -55,7 +55,7 @@ Other representations of profile: [CSV](StructureDefinition-jp-medicationdosage-
   "resourceType" : "StructureDefinition",
   "id" : "jp-medicationdosage-ratecomment",
   "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationDosage_RateComment",
-  "version" : "1.2.0",
+  "version" : "1.2.0-test",
   "name" : "JP_MedicationDosage_RateComment",
   "title" : "JP Core Medication Dosage RateComment Extension",
   "status" : "active",

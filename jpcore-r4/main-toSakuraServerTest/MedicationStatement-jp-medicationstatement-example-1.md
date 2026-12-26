@@ -1,4 +1,4 @@
-# JP Core MedicationStatement Example 服用申告情報 ムコダイン錠２５０ｍｇ - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core MedicationStatement Example 服用申告情報 ムコダイン錠２５０ｍｇ - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

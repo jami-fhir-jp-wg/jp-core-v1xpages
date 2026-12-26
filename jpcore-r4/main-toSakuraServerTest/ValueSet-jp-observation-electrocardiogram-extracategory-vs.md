@@ -1,4 +1,4 @@
-# JP Core Observation Electrocardiogram ExtraCategory ValueSet - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Observation Electrocardiogram ExtraCategory ValueSet - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/ValueSet/JP_ObservationElectrocardiogramExtraCategory_VS
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_ObservationElectrocardiogramExtraCategory_VS
 * **項目**: *Title*
@@ -28,7 +28,7 @@ JP Coreにて定義した心電図のObservationリソースに関する分類�
 
 ### Logical Definition (CLD)
 
-* Include all codes defined in [`http://jpfhir.jp/fhir/core/CodeSystem/JP_ObservationElectrocardiogramExtraCategory_CS`](CodeSystem-jp-observation-electrocardiogram-extracategory-cs.md)version 📦1.2.0
+* Include all codes defined in [`http://jpfhir.jp/fhir/core/CodeSystem/JP_ObservationElectrocardiogramExtraCategory_CS`](CodeSystem-jp-observation-electrocardiogram-extracategory-cs.md)version 📦1.2.0-test
 
  
 
@@ -58,7 +58,7 @@ JP Coreにて定義した心電図のObservationリソースに関する分類�
   "resourceType" : "ValueSet",
   "id" : "jp-observation-electrocardiogram-extracategory-vs",
   "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_ObservationElectrocardiogramExtraCategory_VS",
-  "version" : "1.2.0",
+  "version" : "1.2.0-test",
   "name" : "JP_ObservationElectrocardiogramExtraCategory_VS",
   "title" : "JP Core Observation Electrocardiogram ExtraCategory ValueSet",
   "status" : "active",

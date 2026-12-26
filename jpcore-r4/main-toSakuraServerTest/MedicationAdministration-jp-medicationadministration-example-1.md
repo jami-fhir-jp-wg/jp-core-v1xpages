@@ -1,4 +1,4 @@
-# JP Core MedicationAdministration Example 投薬実施 ムコダイン錠２５０ｍｇ - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core MedicationAdministration Example 投薬実施 ムコダイン錠２５０ｍｇ - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

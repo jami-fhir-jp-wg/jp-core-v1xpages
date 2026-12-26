@@ -1,4 +1,4 @@
-# JP Core Observation DentalOral Tooth Existence Example 口腔診査結果６（歯の有無） - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Observation DentalOral Tooth Existence Example 口腔診査結果６（歯の有無） - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

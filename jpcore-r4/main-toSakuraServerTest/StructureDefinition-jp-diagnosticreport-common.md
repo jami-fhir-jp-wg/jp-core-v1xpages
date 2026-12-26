@@ -1,4 +1,4 @@
-# JP Core DiagnosticReport Common Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core DiagnosticReport Common Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/StructureDefinition/JP_DiagnosticReport_Common
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_DiagnosticReport_Common
 * **項目**: *Title*
@@ -134,7 +134,7 @@ GET [base]/DiagnosticReport?identifier=http://myhospital.com/fhir/diagnosticrepo
   "resourceType" : "StructureDefinition",
   "id" : "jp-diagnosticreport-common",
   "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_DiagnosticReport_Common",
-  "version" : "1.2.0",
+  "version" : "1.2.0-test",
   "name" : "JP_DiagnosticReport_Common",
   "title" : "JP Core DiagnosticReport Common Profile",
   "status" : "active",

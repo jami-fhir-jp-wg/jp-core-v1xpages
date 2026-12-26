@@ -1,4 +1,4 @@
-# jp-insurer-identifier - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# jp-insurer-identifier - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/NamingSystem/jp-insurer-identifier
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_insurer_identifier_NamingSystem
 * **項目**: *Status*
@@ -25,7 +25,7 @@ JP_insurer_identifier_NamingSystem
 | | |
 | :--- | :--- |
 | Defining URL | http://jpfhir.jp/fhir/core/NamingSystem/jp-insurer-identifier |
-| Version | 1.2.0 |
+| Version | 1.2.0-test |
 | Name | JP_insurer_identifier_NamingSystem |
 | Status | active |
 | Definition | JP_insurer_identifier_NamingSystem |
@@ -54,7 +54,7 @@ JP_insurer_identifier_NamingSystem
     },
     {
       "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.version",
-      "valueString" : "1.2.0"
+      "valueString" : "1.2.0-test"
     }
   ],
   "name" : "JP_insurer_identifier_NamingSystem",

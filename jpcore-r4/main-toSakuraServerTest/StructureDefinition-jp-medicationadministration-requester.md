@@ -1,4 +1,4 @@
-# JP Core MedicationAdministration Requester Extension - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core MedicationAdministration Requester Extension - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationAdministration_Requester
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_MedicationAdministration_Requester
 * **項目**: *Title*
@@ -55,7 +55,7 @@ Other representations of profile: [CSV](StructureDefinition-jp-medicationadminis
   "resourceType" : "StructureDefinition",
   "id" : "jp-medicationadministration-requester",
   "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_MedicationAdministration_Requester",
-  "version" : "1.2.0",
+  "version" : "1.2.0-test",
   "name" : "JP_MedicationAdministration_Requester",
   "title" : "JP Core MedicationAdministration Requester Extension",
   "status" : "active",

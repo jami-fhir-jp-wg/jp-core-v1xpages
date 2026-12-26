@@ -1,4 +1,4 @@
-# JP Core DiagnosticReport_Microbiology Example 一般細菌検査レポート - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core DiagnosticReport_Microbiology Example 一般細菌検査レポート - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

@@ -1,4 +1,4 @@
-# JP Core Dental FundamentalStatus CodeSystem - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Dental FundamentalStatus CodeSystem - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/CodeSystem/JP_DentalFundamentalStatus_CS
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_DentalFundamentalStatus_CS
 * **項目**: *Title*
@@ -37,7 +37,7 @@ JP Coreにて定義した歯科のObservationリソースに関する歯の基�
   "resourceType" : "CodeSystem",
   "id" : "jp-dental-fundamentalstatus-cs",
   "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_DentalFundamentalStatus_CS",
-  "version" : "1.2.0",
+  "version" : "1.2.0-test",
   "name" : "JP_DentalFundamentalStatus_CS",
   "title" : "JP Core Dental FundamentalStatus CodeSystem",
   "status" : "active",

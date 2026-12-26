@@ -1,4 +1,4 @@
-# OIDマッピング表 - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# OIDマッピング表 - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**ガイダンス**](guidance.md)

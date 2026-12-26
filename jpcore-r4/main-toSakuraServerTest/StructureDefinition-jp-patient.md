@@ -1,4 +1,4 @@
-# JP Core Patient Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Patient Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/StructureDefinition/JP_Patient
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_Patient
 * **項目**: *Title*
@@ -335,7 +335,7 @@ HTTP/1.1 200 OK [other headers]
   "resourceType" : "StructureDefinition",
   "id" : "jp-patient",
   "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Patient",
-  "version" : "1.2.0",
+  "version" : "1.2.0-test",
   "name" : "JP_Patient",
   "title" : "JP Core Patient Profile",
   "status" : "active",

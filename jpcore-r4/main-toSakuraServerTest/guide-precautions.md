@@ -1,4 +1,4 @@
-# 利用上の注意事項 - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# 利用上の注意事項 - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**ガイダンス**](guidance.md)

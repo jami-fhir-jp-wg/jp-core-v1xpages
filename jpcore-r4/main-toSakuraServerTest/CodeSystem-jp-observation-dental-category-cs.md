@@ -1,4 +1,4 @@
-# JP Core ObservationDentalCategory CodeSystem - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core ObservationDentalCategory CodeSystem - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/CodeSystem/JP_ObservationDentalCategory_CS
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_ObservationDentalCategory_CS
 * **項目**: *Title*
@@ -37,7 +37,7 @@ JP Coreにて定義した歯科のObservationリソースに関するカテゴ�
   "resourceType" : "CodeSystem",
   "id" : "jp-observation-dental-category-cs",
   "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_ObservationDentalCategory_CS",
-  "version" : "1.2.0",
+  "version" : "1.2.0-test",
   "name" : "JP_ObservationDentalCategory_CS",
   "title" : "JP Core ObservationDentalCategory CodeSystem",
   "status" : "active",

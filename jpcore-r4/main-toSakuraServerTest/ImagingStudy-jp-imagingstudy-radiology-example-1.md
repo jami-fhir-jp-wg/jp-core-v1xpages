@@ -1,4 +1,4 @@
-# JP Core ImagingStudy Radiology Example 放射線画像検査 - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core ImagingStudy Radiology Example 放射線画像検査 - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

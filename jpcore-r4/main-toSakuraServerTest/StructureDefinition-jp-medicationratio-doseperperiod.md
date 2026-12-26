@@ -1,4 +1,4 @@
-# JP Core Medication Rate Ratio DataType - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Medication Rate Ratio DataType - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationRatio_DosePerPeriod
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_MedicationRatio_DosePerPeriod
 * **項目**: *Title*
@@ -48,7 +48,7 @@ Other representations of profile: [CSV](StructureDefinition-jp-medicationratio-d
   "resourceType" : "StructureDefinition",
   "id" : "jp-medicationratio-doseperperiod",
   "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationRatio_DosePerPeriod",
-  "version" : "1.2.0",
+  "version" : "1.2.0-test",
   "name" : "JP_MedicationRatio_DosePerPeriod",
   "title" : "JP Core Medication Rate Ratio DataType",
   "status" : "active",

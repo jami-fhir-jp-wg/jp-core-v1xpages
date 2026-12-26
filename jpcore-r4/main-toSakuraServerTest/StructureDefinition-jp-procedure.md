@@ -1,4 +1,4 @@
-# JP Core Procedure Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Procedure Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/StructureDefinition/JP_Procedure
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_Procedure
 * **項目**: *Title*
@@ -194,7 +194,7 @@ GET [base]/Procedure?identifier=http://myhospital.com/fhir/procedure|123
   "resourceType" : "StructureDefinition",
   "id" : "jp-procedure",
   "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Procedure",
-  "version" : "1.2.0",
+  "version" : "1.2.0-test",
   "name" : "JP_Procedure",
   "title" : "JP Core Procedure Profile",
   "status" : "active",

@@ -1,4 +1,4 @@
-# JP Core Observation VitalSigns Example バイタル（呼吸数） - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Observation VitalSigns Example バイタル（呼吸数） - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

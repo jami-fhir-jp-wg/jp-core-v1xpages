@@ -1,4 +1,4 @@
-# JP Core MedicationRequest Example 内服処方指示 パンスポリンＴ錠１００ １００ｍｇ - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core MedicationRequest Example 内服処方指示 パンスポリンＴ錠１００ １００ｍｇ - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

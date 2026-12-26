@@ -1,4 +1,4 @@
-# JP Core Condition Disease Outcome Receipt System ValueSet - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core Condition Disease Outcome Receipt System ValueSet - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/ValueSet/JP_ConditionDiseaseOutcomeReceipt_VS
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_ConditionDiseaseOutcomeReceipt_VS
 * **項目**: *Title*
@@ -28,7 +28,7 @@
 
 ### Logical Definition (CLD)
 
-* Include all codes defined in [`http://jpfhir.jp/fhir/core/CodeSystem/JP_ConditionDiseaseOutcomeReceipt_CS`](CodeSystem-jp-condition-disease-outcome-receipt-cs.md)version 📦1.2.0
+* Include all codes defined in [`http://jpfhir.jp/fhir/core/CodeSystem/JP_ConditionDiseaseOutcomeReceipt_CS`](CodeSystem-jp-condition-disease-outcome-receipt-cs.md)version 📦1.2.0-test
 
  
 
@@ -58,7 +58,7 @@
   "resourceType" : "ValueSet",
   "id" : "jp-condition-disease-outcome-receipt-vs",
   "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_ConditionDiseaseOutcomeReceipt_VS",
-  "version" : "1.2.0",
+  "version" : "1.2.0-test",
   "name" : "JP_ConditionDiseaseOutcomeReceipt_VS",
   "title" : "JP Core Condition Disease Outcome Receipt System ValueSet",
   "status" : "active",

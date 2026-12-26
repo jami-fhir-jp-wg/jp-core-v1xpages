@@ -1,4 +1,4 @@
-# JP Core ImagingStudy Endoscopy Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0
+# JP Core ImagingStudy Endoscopy Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/StructureDefinition/JP_ImagingStudy_Endoscopy
 * **項目**: *Version*
-  * **内容**: 1.2.0
+  * **内容**: 1.2.0-test
 * **項目**: *Name*
   * **内容**: JP_ImagingStudy_Endoscopy
 * **項目**: *Title*
@@ -153,7 +153,7 @@ ImagingStudyはDICOM tagとの対応が重要である。各エレメントとDI
   "resourceType" : "StructureDefinition",
   "id" : "jp-imagingstudy-endoscopy",
   "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_ImagingStudy_Endoscopy",
-  "version" : "1.2.0",
+  "version" : "1.2.0-test",
   "name" : "JP_ImagingStudy_Endoscopy",
   "title" : "JP Core ImagingStudy Endoscopy Profile",
   "status" : "active",
