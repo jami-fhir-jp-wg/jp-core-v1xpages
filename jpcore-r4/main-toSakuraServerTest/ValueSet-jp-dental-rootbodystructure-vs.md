@@ -1,4 +1,4 @@
-# JP Core Dental RootBodyStructure ValueSet - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core Dental RootBodyStructure ValueSet - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/ValueSet/JP_DentalRootBodyStructure_VS
 * **項目**: *Version*
-  * **内容**: 1.2.0-test
+  * **内容**: 1.2.0
 * **項目**: *Name*
   * **内容**: JP_DentalRootBodyStructure_VS
 * **項目**: *Title*
@@ -29,7 +29,7 @@ JP Coreにて定義した歯科のObservationリソースに関する歯根に�
 
 ### Logical Definition (CLD)
 
-* Include all codes defined in [`http://jpfhir.jp/fhir/core/CodeSystem/JP_DentalRootBodyStructure_CS`](CodeSystem-jp-dental-rootbodystructure-cs.md)version 📦1.2.0-test
+* Include all codes defined in [`http://jpfhir.jp/fhir/core/CodeSystem/JP_DentalRootBodyStructure_CS`](CodeSystem-jp-dental-rootbodystructure-cs.md)version 📦1.2.0
 
  
 
@@ -59,7 +59,7 @@ JP Coreにて定義した歯科のObservationリソースに関する歯根に�
   "resourceType" : "ValueSet",
   "id" : "jp-dental-rootbodystructure-vs",
   "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_DentalRootBodyStructure_VS",
-  "version" : "1.2.0-test",
+  "version" : "1.2.0",
   "name" : "JP_DentalRootBodyStructure_VS",
   "title" : "JP Core Dental RootBodyStructure ValueSet",
   "status" : "active",

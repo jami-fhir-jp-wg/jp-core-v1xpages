@@ -1,4 +1,4 @@
-# jp-medis-medicationcodehot7-namingsystem - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# jp-medis-medicationcodehot7-namingsystem - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/NamingSystem/jp-medis-medicationcodehot7-namingsystem
 * **項目**: *Version*
-  * **内容**: 1.2.0-test
+  * **内容**: 1.2.0
 * **項目**: *Name*
   * **内容**: JP_MEDIS_MedicationCodeHOT7_NamingSystem
 * **項目**: *Status*
@@ -25,7 +25,7 @@ JP Core MedicationCode HOT7 NamingSystem MEDIS 医薬品処方用番号（ＨＯ
 | | |
 | :--- | :--- |
 | Defining URL | http://jpfhir.jp/fhir/core/NamingSystem/jp-medis-medicationcodehot7-namingsystem |
-| Version | 1.2.0-test |
+| Version | 1.2.0 |
 | Name | JP_MEDIS_MedicationCodeHOT7_NamingSystem |
 | Status | active |
 | Definition | JP Core MedicationCode HOT7 NamingSystem MEDIS 医薬品処方用番号（ＨＯＴ７） |
@@ -61,7 +61,7 @@ JP Core MedicationCode HOT7 NamingSystem MEDIS 医薬品処方用番号（ＨＯ
     },
     {
       "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.version",
-      "valueString" : "1.2.0-test"
+      "valueString" : "1.2.0"
     }
   ],
   "name" : "JP_MEDIS_MedicationCodeHOT7_NamingSystem",

@@ -1,4 +1,4 @@
-# JP Core Dental BodySite CodeSystem - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core Dental BodySite CodeSystem - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/CodeSystem/JP_DentalBodySite_CS
 * **項目**: *Version*
-  * **内容**: 1.2.0-test
+  * **内容**: 1.2.0
 * **項目**: *Name*
   * **内容**: JP_DentalBodySite_CS
 * **項目**: *Title*
@@ -37,7 +37,7 @@ JP Coreにて定義した歯科のObservationリソースに関する身体部�
   "resourceType" : "CodeSystem",
   "id" : "jp-dental-bodysite-cs",
   "url" : "http://jpfhir.jp/fhir/core/CodeSystem/JP_DentalBodySite_CS",
-  "version" : "1.2.0-test",
+  "version" : "1.2.0",
   "name" : "JP_DentalBodySite_CS",
   "title" : "JP Core Dental BodySite CodeSystem",
   "status" : "active",

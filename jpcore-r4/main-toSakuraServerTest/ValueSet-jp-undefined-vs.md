@@ -1,4 +1,4 @@
-# JP Core Undefined ValueSet - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core Undefined ValueSet - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/ValueSet/JP_Undefined_VS
 * **項目**: *Version*
-  * **内容**: 1.2.0-test
+  * **内容**: 1.2.0
 * **項目**: *Name*
   * **内容**: JP_Undefined_VS
 * **項目**: *Title*
@@ -28,7 +28,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
 
 ### Logical Definition (CLD)
 
-* Include all codes defined in [`http://jpfhir.jp/fhir/core/CodeSystem/JP_Undefined_CS`](CodeSystem-jp-undefined-cs.md)version 📦1.2.0-test
+* Include all codes defined in [`http://jpfhir.jp/fhir/core/CodeSystem/JP_Undefined_CS`](CodeSystem-jp-undefined-cs.md)version 📦1.2.0
 
  
 
@@ -58,7 +58,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "jp-undefined-vs",
   "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_Undefined_VS",
-  "version" : "1.2.0-test",
+  "version" : "1.2.0",
   "name" : "JP_Undefined_VS",
   "title" : "JP Core Undefined ValueSet",
   "status" : "active",

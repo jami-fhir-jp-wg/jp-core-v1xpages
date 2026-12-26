@@ -1,4 +1,4 @@
-# JP Core Media Endoscopy Example 内視鏡画像 - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core Media Endoscopy Example 内視鏡画像 - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

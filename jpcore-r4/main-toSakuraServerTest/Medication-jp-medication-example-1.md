@@ -1,4 +1,4 @@
-# JP Core Medication Example ホリゾン注射液１０ｍｇ - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core Medication Example ホリゾン注射液１０ｍｇ - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

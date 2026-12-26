@@ -1,4 +1,4 @@
-# JP Core Observation Radiology Impression Example 画像診断報告書（インプレッション） - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core Observation Radiology Impression Example 画像診断報告書（インプレッション） - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

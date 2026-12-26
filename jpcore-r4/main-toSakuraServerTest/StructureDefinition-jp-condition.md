@@ -1,4 +1,4 @@
-# JP Core Condition Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core Condition Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/StructureDefinition/JP_Condition
 * **項目**: *Version*
-  * **内容**: 1.2.0-test
+  * **内容**: 1.2.0
 * **項目**: *Name*
   * **内容**: JP_Condition
 * **項目**: *Title*
@@ -231,7 +231,7 @@ GET [base]/Condition?patient=Patient/123
   "resourceType" : "StructureDefinition",
   "id" : "jp-condition",
   "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Condition",
-  "version" : "1.2.0-test",
+  "version" : "1.2.0",
   "name" : "JP_Condition",
   "title" : "JP Core Condition Profile",
   "status" : "active",

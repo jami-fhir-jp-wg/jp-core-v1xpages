@@ -1,4 +1,4 @@
-# jp-medicationroute-hl7-0162-namingsystem - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# jp-medicationroute-hl7-0162-namingsystem - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/NamingSystem/jp-medicationroute-hl7-0162-namingsystem
 * **項目**: *Version*
-  * **内容**: 1.2.0-test
+  * **内容**: 1.2.0
 * **項目**: *Name*
   * **内容**: JP_MedicationRoute_HL7_0162_NamingSystem
 * **項目**: *Status*
@@ -25,7 +25,7 @@ JP MedicationRouteHL7 0162 NamingSystem
 | | |
 | :--- | :--- |
 | Defining URL | http://jpfhir.jp/fhir/core/NamingSystem/jp-medicationroute-hl7-0162-namingsystem |
-| Version | 1.2.0-test |
+| Version | 1.2.0 |
 | Name | JP_MedicationRoute_HL7_0162_NamingSystem |
 | Status | active |
 | Definition | JP MedicationRouteHL7 0162 NamingSystem |
@@ -67,7 +67,7 @@ JP MedicationRouteHL7 0162 NamingSystem
     },
     {
       "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.version",
-      "valueString" : "1.2.0-test"
+      "valueString" : "1.2.0"
     }
   ],
   "name" : "JP_MedicationRoute_HL7_0162_NamingSystem",

@@ -1,4 +1,4 @@
-# 欠損値（データが存在しない場合）の扱い - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# 欠損値（データが存在しない場合）の扱い - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**ガイダンス**](guidance.md)

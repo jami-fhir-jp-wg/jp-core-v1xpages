@@ -1,4 +1,4 @@
-# JP Core MedicationRequest Injection Example 注射処方指示 ワンショット静脈注射 - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core MedicationRequest Injection Example 注射処方指示 ワンショット静脈注射 - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

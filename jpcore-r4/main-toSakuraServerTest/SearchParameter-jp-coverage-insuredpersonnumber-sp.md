@@ -1,4 +1,4 @@
-# jp-coverage-insuredpersonnumber-sp - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# jp-coverage-insuredpersonnumber-sp - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/SearchParameter/JP_Coverage_InsuredPersonNumber_SP
 * **項目**: *Version*
-  * **内容**: 1.2.0-test
+  * **内容**: 1.2.0
 * **項目**: *Name*
   * **内容**: JP_Coverage_InsuredPersonNumber_SP
 * **項目**: *Status*
@@ -46,7 +46,7 @@ CoverageリソースのInsuredPersonNumber(健康保険における被保険者�
   "resourceType" : "SearchParameter",
   "id" : "jp-coverage-insuredpersonnumber-sp",
   "url" : "http://jpfhir.jp/fhir/core/SearchParameter/JP_Coverage_InsuredPersonNumber_SP",
-  "version" : "1.2.0-test",
+  "version" : "1.2.0",
   "name" : "JP_Coverage_InsuredPersonNumber_SP",
   "status" : "active",
   "date" : "2024-12-30",

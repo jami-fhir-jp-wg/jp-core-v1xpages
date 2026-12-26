@@ -1,4 +1,4 @@
-# JP Core MedicationDispense Injection Example 調剤実施 注射薬 - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core MedicationDispense Injection Example 調剤実施 注射薬 - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

@@ -1,4 +1,4 @@
-# JP Core Observation SocialHistory Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core Observation SocialHistory Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_SocialHistory
 * **項目**: *Version*
-  * **内容**: 1.2.0-test
+  * **内容**: 1.2.0
 * **項目**: *Name*
   * **内容**: JP_Observation_SocialHistory
 * **項目**: *Title*
@@ -102,7 +102,7 @@ ObservationリソースのOperation一覧の定義はユースケースに依存
   "resourceType" : "StructureDefinition",
   "id" : "jp-observation-socialhistory",
   "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_Observation_SocialHistory",
-  "version" : "1.2.0-test",
+  "version" : "1.2.0",
   "name" : "JP_Observation_SocialHistory",
   "title" : "JP Core Observation SocialHistory Profile",
   "status" : "active",

@@ -1,4 +1,4 @@
-# JP Core Observation PhysicalExam Example 身体所見（腹痛） - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core Observation PhysicalExam Example 身体所見（腹痛） - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

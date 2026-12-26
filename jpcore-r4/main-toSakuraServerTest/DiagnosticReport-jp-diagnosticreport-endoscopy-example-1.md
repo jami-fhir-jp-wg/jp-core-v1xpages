@@ -1,4 +1,4 @@
-# JP Core DiagnosticReport Endoscopy Example 内視鏡検査レポート - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core DiagnosticReport Endoscopy Example 内視鏡検査レポート - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

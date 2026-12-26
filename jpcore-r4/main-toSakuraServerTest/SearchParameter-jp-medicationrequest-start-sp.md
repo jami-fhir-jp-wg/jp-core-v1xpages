@@ -1,4 +1,4 @@
-# jp-medicationrequest-start-sp - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# jp-medicationrequest-start-sp - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/SearchParameter/JP_MedicationRequest_Start_SP
 * **項目**: *Version*
-  * **内容**: 1.2.0-test
+  * **内容**: 1.2.0
 * **項目**: *Name*
   * **内容**: JP_MedicationRequest_Start_SP
 * **項目**: *Status*
@@ -47,7 +47,7 @@ MedicationRequestリソースをExtensionの服用期間の開始日で検索す
   "resourceType" : "SearchParameter",
   "id" : "jp-medicationrequest-start-sp",
   "url" : "http://jpfhir.jp/fhir/core/SearchParameter/JP_MedicationRequest_Start_SP",
-  "version" : "1.2.0-test",
+  "version" : "1.2.0",
   "name" : "JP_MedicationRequest_Start_SP",
   "status" : "active",
   "date" : "2024-12-30",

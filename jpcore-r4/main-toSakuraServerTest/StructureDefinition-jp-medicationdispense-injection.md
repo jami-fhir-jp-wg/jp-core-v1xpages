@@ -1,4 +1,4 @@
-# JP Core MedicationDispense Injection Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core MedicationDispense Injection Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationDispense_Injection
 * **項目**: *Version*
-  * **内容**: 1.2.0-test
+  * **内容**: 1.2.0
 * **項目**: *Name*
   * **内容**: JP_MedicationDispense_Injection
 * **項目**: *Title*
@@ -506,7 +506,7 @@ MedicationDispenseは薬剤をCodeableConceptとして1つまでしか持つか�
   "resourceType" : "StructureDefinition",
   "id" : "jp-medicationdispense-injection",
   "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationDispense_Injection",
-  "version" : "1.2.0-test",
+  "version" : "1.2.0",
   "name" : "JP_MedicationDispense_Injection",
   "title" : "JP Core MedicationDispense Injection Profile",
   "status" : "active",

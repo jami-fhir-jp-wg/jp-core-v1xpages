@@ -1,4 +1,4 @@
-# JP Core Client CapabilityStatement - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core Client CapabilityStatement - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/CapabilityStatement/JP_Client_CapabilityStatement
 * **項目**: *Version*
-  * **内容**: 1.2.0-test
+  * **内容**: 1.2.0
 * **項目**: *Name*
   * **内容**: JP_Client_CapabilityStatement
 * **項目**: *Title*
@@ -31,7 +31,7 @@ JP Core実装ガイドを利用したサイトを作成する際にクライア�
 
 ## JP Core Client CapabilityStatement
 
-* Implementation Guide Version: 1.2.0-test 
+* Implementation Guide Version: 1.2.0 
 * FHIR Version: 4.0.1 
 * Supported Formats: `json`, `xml`
 * Published on: 2024-12-30 
@@ -652,7 +652,7 @@ Search Parameters
   "resourceType" : "CapabilityStatement",
   "id" : "jp-client-capabilitystatement",
   "url" : "http://jpfhir.jp/fhir/core/CapabilityStatement/JP_Client_CapabilityStatement",
-  "version" : "1.2.0-test",
+  "version" : "1.2.0",
   "name" : "JP_Client_CapabilityStatement",
   "title" : "JP Core Client CapabilityStatement",
   "status" : "active",

@@ -1,4 +1,4 @@
-# Must SupportとCardinality(多重度)のルール - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# Must SupportとCardinality(多重度)のルール - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**ガイダンス**](guidance.md)

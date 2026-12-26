@@ -1,4 +1,4 @@
-# JP Core Observation Endoscopy Example 診断（腺腫） - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core Observation Endoscopy Example 診断（腺腫） - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

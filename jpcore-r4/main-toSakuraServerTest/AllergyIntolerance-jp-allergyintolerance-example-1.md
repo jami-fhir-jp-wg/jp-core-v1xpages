@@ -1,4 +1,4 @@
-# JP Core AllergyIntolerance Example 食物アレルギー（小麦） - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core AllergyIntolerance Example 食物アレルギー（小麦） - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

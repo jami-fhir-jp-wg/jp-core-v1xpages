@@ -1,4 +1,4 @@
-# JP Core Medication Ratio Amount DataType - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core Medication Ratio Amount DataType - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationRatio_Amount
 * **項目**: *Version*
-  * **内容**: 1.2.0-test
+  * **内容**: 1.2.0
 * **項目**: *Name*
   * **内容**: JP_MedicationRatio_Amount
 * **項目**: *Title*
@@ -47,7 +47,7 @@ Other representations of profile: [CSV](StructureDefinition-jp-medicationratio-a
   "resourceType" : "StructureDefinition",
   "id" : "jp-medicationratio-amount",
   "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationRatio_Amount",
-  "version" : "1.2.0-test",
+  "version" : "1.2.0",
   "name" : "JP_MedicationRatio_Amount",
   "title" : "JP Core Medication Ratio Amount DataType",
   "status" : "active",

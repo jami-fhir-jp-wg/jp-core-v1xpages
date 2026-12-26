@@ -1,4 +1,4 @@
-# JP Core DICOM Modality ValueSet - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core DICOM Modality ValueSet - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/ValueSet/JP_DICOMModality_VS
 * **項目**: *Version*
-  * **内容**: 1.2.0-test
+  * **内容**: 1.2.0
 * **項目**: *Name*
   * **内容**: JP_DICOMModality_VS
 * **項目**: *Title*
@@ -59,7 +59,7 @@
   "resourceType" : "ValueSet",
   "id" : "jp-dicommodality-vs",
   "url" : "http://jpfhir.jp/fhir/core/ValueSet/JP_DICOMModality_VS",
-  "version" : "1.2.0-test",
+  "version" : "1.2.0",
   "name" : "JP_DICOMModality_VS",
   "title" : "JP Core DICOM Modality ValueSet",
   "status" : "active",

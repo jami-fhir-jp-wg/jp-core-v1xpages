@@ -1,4 +1,4 @@
-# FHIR Contents List - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# FHIR Contents List - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * **FHIR Contents List**

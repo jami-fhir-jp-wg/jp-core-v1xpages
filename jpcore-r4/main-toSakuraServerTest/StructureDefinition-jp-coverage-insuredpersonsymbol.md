@@ -1,4 +1,4 @@
-# JP Core Coverage InsuredPersonSymbol Extension - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core Coverage InsuredPersonSymbol Extension - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Coverage_InsuredPersonSymbol
 * **項目**: *Version*
-  * **内容**: 1.2.0-test
+  * **内容**: 1.2.0
 * **項目**: *Name*
   * **内容**: JP_Coverage_InsuredPersonSymbol
 * **項目**: *Title*
@@ -56,7 +56,7 @@ Other representations of profile: [CSV](StructureDefinition-jp-coverage-insuredp
   "resourceType" : "StructureDefinition",
   "id" : "jp-coverage-insuredpersonsymbol",
   "url" : "http://jpfhir.jp/fhir/core/Extension/StructureDefinition/JP_Coverage_InsuredPersonSymbol",
-  "version" : "1.2.0-test",
+  "version" : "1.2.0",
   "name" : "JP_Coverage_InsuredPersonSymbol",
   "title" : "JP Core Coverage InsuredPersonSymbol Extension",
   "status" : "active",

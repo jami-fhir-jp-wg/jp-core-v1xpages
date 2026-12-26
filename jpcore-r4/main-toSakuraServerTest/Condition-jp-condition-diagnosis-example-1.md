@@ -1,4 +1,4 @@
-# JP Core Condition Diagnosis Example 病名（過敏性大腸炎の初期疾患） - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core Condition Diagnosis Example 病名（過敏性大腸炎の初期疾患） - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

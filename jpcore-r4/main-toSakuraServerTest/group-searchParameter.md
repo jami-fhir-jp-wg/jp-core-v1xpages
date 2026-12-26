@@ -1,4 +1,4 @@
-# Search Parameter - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# Search Parameter - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**FHIR Contents List**](group-fhircontents.md)

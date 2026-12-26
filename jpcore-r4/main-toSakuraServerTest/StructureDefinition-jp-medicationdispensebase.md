@@ -1,4 +1,4 @@
-# JP Core MedicationDispenseBase Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core MedicationDispenseBase Profile - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationDispenseBase
 * **項目**: *Version*
-  * **内容**: 1.2.0-test
+  * **内容**: 1.2.0
 * **項目**: *Name*
   * **内容**: JP_MedicationDispenseBase
 * **項目**: *Title*
@@ -48,7 +48,7 @@ Other representations of profile: [CSV](StructureDefinition-jp-medicationdispens
   "resourceType" : "StructureDefinition",
   "id" : "jp-medicationdispensebase",
   "url" : "http://jpfhir.jp/fhir/core/StructureDefinition/JP_MedicationDispenseBase",
-  "version" : "1.2.0-test",
+  "version" : "1.2.0",
   "name" : "JP_MedicationDispenseBase",
   "title" : "JP Core MedicationDispenseBase Profile",
   "status" : "active",

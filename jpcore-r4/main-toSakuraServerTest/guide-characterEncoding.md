@@ -1,4 +1,4 @@
-# 文字コード - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# 文字コード - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**ガイダンス**](guidance.md)

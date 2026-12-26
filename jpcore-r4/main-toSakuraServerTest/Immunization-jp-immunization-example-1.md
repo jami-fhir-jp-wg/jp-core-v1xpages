@@ -1,4 +1,4 @@
-# JP Core Immunization Example 肺炎球菌ワクチン接種 - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core Immunization Example 肺炎球菌ワクチン接種 - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

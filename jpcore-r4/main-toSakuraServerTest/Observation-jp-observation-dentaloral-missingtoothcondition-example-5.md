@@ -1,4 +1,4 @@
-# JP Core Observation DentalOral Missing Tooth Condition Example 口腔診査結果５（欠損歯の状態） - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# JP Core Observation DentalOral Missing Tooth Condition Example 口腔診査結果５（欠損歯の状態） - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)

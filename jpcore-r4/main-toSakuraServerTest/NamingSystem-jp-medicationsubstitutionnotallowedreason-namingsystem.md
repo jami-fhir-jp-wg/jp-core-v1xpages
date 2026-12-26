@@ -1,4 +1,4 @@
-# jp-medicationsubstitutionnotallowedreason-namingsystem - HL7 FHIR JP Core ImplementationGuide v1.2.0-test
+# jp-medicationsubstitutionnotallowedreason-namingsystem - HL7 FHIR JP Core ImplementationGuide v1.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -9,7 +9,7 @@
 * **項目**: *定義URL*
   * **内容**: http://jpfhir.jp/fhir/core/NamingSystem/jp-medicationsubstitutionnotallowedreason-namingsystem
 * **項目**: *Version*
-  * **内容**: 1.2.0-test
+  * **内容**: 1.2.0
 * **項目**: *Name*
   * **内容**: JP_MedicationSubstitutionNotAllowedReason_NamingSystem
 * **項目**: *Status*
@@ -25,7 +25,7 @@ JP Core MedicationSubstitution NotAllowedReason NamingSystem 後発品変更不�
 | | |
 | :--- | :--- |
 | Defining URL | http://jpfhir.jp/fhir/core/NamingSystem/jp-medicationsubstitutionnotallowedreason-namingsystem |
-| Version | 1.2.0-test |
+| Version | 1.2.0 |
 | Name | JP_MedicationSubstitutionNotAllowedReason_NamingSystem |
 | Status | active |
 | Definition | JP Core MedicationSubstitution NotAllowedReason NamingSystem 後発品変更不可コード |
@@ -61,7 +61,7 @@ JP Core MedicationSubstitution NotAllowedReason NamingSystem 後発品変更不�
     },
     {
       "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.version",
-      "valueString" : "1.2.0-test"
+      "valueString" : "1.2.0"
     }
   ],
   "name" : "JP_MedicationSubstitutionNotAllowedReason_NamingSystem",
