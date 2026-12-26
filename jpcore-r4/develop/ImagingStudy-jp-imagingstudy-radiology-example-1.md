@@ -8,7 +8,7 @@
 
 Profile: [JP Core ImagingStudy Radiology Profile](StructureDefinition-jp-imagingstudy-radiology.md)
 
-**identifier**: [DICOM Unique Id](http://terminology.hl7.org/7.3.0/NamingSystem-dui.html)/urn:oid:2.16.124.113543.6003.1154777499.30246.19789.3503430045
+**identifier**: [DICOM Unique Id](http://terminology.hl7.org/7.5.0/NamingSystem-dui.html)/urn:oid:2.16.124.113543.6003.1154777499.30246.19789.3503430045
 
 **status**: Available
 
@@ -27,7 +27,7 @@ Profile: [JP Core ImagingStudy Radiology Profile](StructureDefinition-jp-imaging
 | | | | |
 | :--- | :--- | :--- | :--- |
 | - | **Uid** | **SopClass** | **Number** |
-| * | 2.16.124.113543.6003.189642796.63084.16748.2599092903 | [DICOM® Unique Identifiers: 1.2.840.10008.5.1.4.1.1.2](https://simplifier.net/resolve?scope=jpfhir-terminology@1.4.0&canonical=http://hl7.org/fhir/uv/imaging-service-request-ig/CodeSystem/dicom-uids#dicom-uids-cs-1.462.46840.4610008.465.461.464.461.461.462)(CTImageStorage) | 1 |
+| * | 2.16.124.113543.6003.189642796.63084.16748.2599092903 | [DICOM® Unique Identifiers: 1.2.840.10008.5.1.4.1.1.2](https://simplifier.net/resolve?scope=jpfhir-terminology@2.0.0&canonical=http://hl7.org/fhir/uv/imaging-service-request-ig/CodeSystem/dicom-uids#dicom-uids-cs-1.462.46840.4610008.465.461.464.461.461.462)(CTImageStorage) | 1 |
 
 
 本実装ガイドへのご質問・ご指摘については、

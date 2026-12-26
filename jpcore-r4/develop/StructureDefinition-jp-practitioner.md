@@ -87,7 +87,7 @@ Practitioner.qualificationには、以下の医療従事者のqualification(資�
 | | | |
 | :--- | :--- | :--- |
 | narcoticPrescriptionLicenseNumber | 麻薬施用者免許番号を表現する | qualification.identifier.system = "urn:oid:1.2.392.100495.20.3.32.1[都道府県番号]" を指定し、麻薬取扱免許番号を同valueに格納する。[都道府県番号](https://www.mhlw.go.jp/topics/2007/07/dl/tp0727-1d.pdf) |
-| MedicalRegistrationNumber | 医籍登録者番号を表現する | qualification.identifier.system = "http://jpfhir.jp/fhir/core/mhlw/IdSystem/medicalRegistrationNumber" を指定し、医籍登録者番号を同valueに格納する。 |
+| medicalRegistrationNumber | 医籍登録者番号を表現する | qualification.identifier.system = "http://jpfhir.jp/fhir/core/mhlw/IdSystem/medicalRegistrationNumber" を指定し、医籍登録者番号を同valueに格納する。 |
 
 ## 利用方法
 
@@ -119,7 +119,7 @@ GET [base]/Practitioner?identifier=urn:oid:1.2.392.100495.20.3.41.11312345670|12
 ```
 
 指定された識別子(identifier)に一致するPractitionerリソースを含むBundleを検索する。
-1. name 検索パラメータを使用して、任意の名前パートによる文字列検索をサポートしなければならない（**SHALL**） S
+1. name 検索パラメータを使用して、任意の名前パートによる文字列検索をサポートしなければならない（**SHALL**）
 
 ```
 GET [base]/Practitioner?name={string}
@@ -240,7 +240,7 @@ GET [base]/Practitioner?name=山田
         "path" : "Practitioner.identifier",
         "short" : "An identifier for the person as this agent Practitionerリソースに対する識別子【詳細参照】",
         "definition" : "An identifier that applies to this person in this role.  \nある役割の人に適用される識別子。",
-        "comment" : "【JP Core仕様】IDの名前空間を表す Practitioner.identifier.systemと ID値そのものを表す Practitioner.identifier.value の組み合わせとして表現する。  \nPractitioner.identifier.systemは以下の割り当てる。  \n　  \n　- 医師の場合 : urn:oid:1.2.392.100495.20.3.41.医療機関識別OID番号  \n　- 歯科医師の場合、urn:oid:1.2.392.100495.20.3.42.医療機関識別OID番号  \n　  \n医療機関識別OID番号は患者IDの発行者である施設を識別するものであり、医療機関コード（１０桁）の先頭に１をつけた11桁とする。医療機関コード（１０桁）の詳細についてはOrganizationプロファイルの医療機関コード１０桁の説明を参照すること。  \n例：医療機関コード「1312345670」での医師の場合「urn:oid:1.2.392.100495.20.3.41.11312345670」  \n　  \nなお、urn:oid:1.2.392.100495.20.3.41 の部分は、「[処方情報 HL7FHIR 記述仕様](https://std.jpfhir.jp/stddoc/ePrescriptionDataFHIR_v1x.pdf)」表19 識別子名前空間一覧において処方医 IDに割り当てられたOIDのURL型である。  \n　  \n地域医療連携ネットワークの地域医療従事者IDを指定する場合も同様に、地域医療従事者IDを識別する名前空間（IHE ITI PIX等で使用されるOID等）を system に使用することができる。  \n医師、歯科医師以外の医療者のIDの名前空間を表す system 値はまだ未定のため、空白もしくは「ドメイン名/PractitionerのSystem発行キー」などの識別コードを入れること。  \n　  \n例：http://www.abd-hospital.co.jp/practitioner-system",
+        "comment" : "【JP Core仕様】IDの名前空間を表す Practitioner.identifier.systemと ID値そのものを表す Practitioner.identifier.value の組み合わせとして表現する。  \nPractitioner.identifier.systemは以下の通り割り当てる。  \n　  \n　- 医師の場合 : urn:oid:1.2.392.100495.20.3.41.医療機関識別OID番号  \n　- 歯科医師の場合、urn:oid:1.2.392.100495.20.3.42.医療機関識別OID番号  \n　  \n医療機関識別OID番号は患者IDの発行者である施設を識別するものであり、医療機関コード（１０桁）の先頭に１をつけた11桁とする。医療機関コード（１０桁）の詳細についてはOrganizationプロファイルの医療機関コード１０桁の説明を参照すること。  \n例：医療機関コード「1312345670」での医師の場合「urn:oid:1.2.392.100495.20.3.41.11312345670」  \n　  \nなお、urn:oid:1.2.392.100495.20.3.41 の部分は、「[処方情報 HL7FHIR 記述仕様](https://std.jpfhir.jp/stddoc/ePrescriptionDataFHIR_v1x.pdf)」表19 識別子名前空間一覧において処方医 IDに割り当てられたOIDのURL型である。  \n　  \n地域医療連携ネットワークの地域医療従事者IDを指定する場合も同様に、地域医療従事者IDを識別する名前空間（IHE ITI PIX等で使用されるOID等）を system に使用することができる。  \n医師、歯科医師以外の医療者のIDの名前空間を表す system 値はまだ未定のため、空白もしくは「ドメイン名/PractitionerのSystem発行キー」などの識別コードを入れること。  \n　  \n例：http://www.abd-hospital.co.jp/practitioner-system",
         "requirements" : "多くの場合、エージェントには特定の識別子が割り当てられている。"
       },
       {

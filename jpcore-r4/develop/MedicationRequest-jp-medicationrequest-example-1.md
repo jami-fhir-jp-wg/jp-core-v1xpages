@@ -37,7 +37,7 @@ Profile: [JP Core MedicationRequest Profile](StructureDefinition-jp-medicationre
 | | | | | |
 | :--- | :--- | :--- | :--- | :--- |
 | - | **Value** | **Unit** | **System** | **Code** |
-| * | 3 | 日 | [http://unitsofmeasure.org](https://simplifier.net/resolve?scope=jpfhir-terminology@1.4.0&canonical=http://unitsofmeasure.org) | d |
+| * | 3 | 日 | [http://unitsofmeasure.org](https://simplifier.net/resolve?scope=jpfhir-terminology@2.0.0&canonical=http://unitsofmeasure.org) | d |
 
 
 本実装ガイドへのご質問・ご指摘については、

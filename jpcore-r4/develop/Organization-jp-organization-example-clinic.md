@@ -8,9 +8,9 @@
 
 Profile: [JP Core Organization Profile](StructureDefinition-jp-organization.md)
 
-**JP Core Organization PrefectureNo Extension**: [JP Core PrefectureNumber CodeSystem: 13](https://simplifier.net/resolve?scope=jpfhir-terminology@1.4.0&canonical=http://jpfhir.jp/fhir/core/mhlw/CodeSystem/PrefectureNo-2digits#jp-prefecturenumber-cs-13) (東京都)
+**JP Core Organization PrefectureNo Extension**: [JP Core PrefectureNumber CodeSystem: 13](https://simplifier.net/resolve?scope=jpfhir-terminology@2.0.0&canonical=http://jpfhir.jp/fhir/core/mhlw/CodeSystem/PrefectureNo-2digits#jp-prefecturenumber-cs-13) (東京都)
 
-**JP Core Organization InsuranceOrganizationCategory Extension**: [JP Core MedicalFeeScoreType CodeSystem: 1](https://simplifier.net/resolve?scope=jpfhir-terminology@1.4.0&canonical=http://jpfhir.jp/fhir/core/mhlw/CodeSystem/MedicationFeeScoreType#jp-medicalfeescoretype-cs-1) (医科)
+**JP Core Organization InsuranceOrganizationCategory Extension**: [JP Core MedicalFeeScoreType CodeSystem: 1](https://simplifier.net/resolve?scope=jpfhir-terminology@2.0.0&canonical=http://jpfhir.jp/fhir/core/mhlw/CodeSystem/MedicationFeeScoreType#jp-medicalfeescoretype-cs-1) (医科)
 
 **JP Core Organization InsuranceOrganizationNo Extension**: [JP_Medical_OrganizationID_NamingSystem](NamingSystem-jp-medical-organizationid-namingsystem.md)/1234567
 

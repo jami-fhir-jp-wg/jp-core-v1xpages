@@ -17,7 +17,7 @@ Profile: [JP Core Practitioner Profile](StructureDefinition-jp-practitioner.md)
 | | | |
 | :--- | :--- | :--- |
 | - | **Identifier** | **Code** |
-| * | [JP_Medical_Registration_Number_NamingSystem](NamingSystem-jp-medical-registration-number-namingsystem.md)/999999-00001 | 医籍登録番号 |
+| * | [JP_Medical_Registration_Number_NamingSystem](NamingSystem-jp-medical-registration-number-namingsystem.md)/9999902 | 医籍登録番号 |
 
 本実装ガイドへのご質問・ご指摘については、
 [GitHub Issue](https://github.com/jami-fhir-jp-wg/jp-core-v1x/issues)および
@@ -64,7 +64,7 @@ Profile: [JP Core Practitioner Profile](StructureDefinition-jp-practitioner.md)
       "identifier" : [
         {
           "system" : "http://jpfhir.jp/fhir/core/mhlw/IdSystem/medicalRegistrationNumber",
-          "value" : "999999-00001"
+          "value" : "9999902"
         }
       ],
       "code" : {

@@ -47,7 +47,7 @@ Profile: [JP Core Practitioner Profile](StructureDefinition-jp-practitioner.md)
         }
       ],
       "text" : "アイチ タロウ",
-      "family" : "チバ",
+      "family" : "アイチ",
       "given" : ["タロウ"]
     }
   ],

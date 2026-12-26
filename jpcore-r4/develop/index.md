@@ -225,7 +225,7 @@ JP Core は以下の方々、および各サーブワーキンググループの
       ],
       "uri" : "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
       "packageId" : "hl7.terminology.r4",
-      "version" : "7.3.0"
+      "version" : "7.5.0"
     },
     {
       "id" : "hl7ext",
@@ -237,13 +237,13 @@ JP Core は以下の方々、および各サーブワーキンググループの
       ],
       "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
       "packageId" : "hl7.fhir.uv.extensions.r4",
-      "version" : "5.3.0"
+      "version" : "5.4.1"
     },
     {
-      "id" : "jpfhir_terminology",
+      "id" : "jpfhir_terminology_r4",
       "uri" : "http://jpfhir.jp/fhir/jpfhir-terminology/ImplementationGuide/jpfhir-terminology",
-      "packageId" : "jpfhir-terminology",
-      "version" : "1.4.0"
+      "packageId" : "jpfhir-terminology.r4",
+      "version" : "2.0.0"
     }
   ],
   "definition" : {

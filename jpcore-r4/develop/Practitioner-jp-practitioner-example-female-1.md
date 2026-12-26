@@ -16,7 +16,7 @@ Profile: [JP Core Practitioner Profile](StructureDefinition-jp-practitioner.md)
 
 > **qualification****identifier**:[JP_prefecture_IdSystem_NamingSystem](NamingSystem-jp-prefecture-IdSystem.md)/999-54321**code**:麻薬施用者番号
 
-> **qualification****identifier**:[JP_Medical_Registration_Number_NamingSystem](NamingSystem-jp-medical-registration-number-namingsystem.md)/999999-00001**code**:医籍登録番号
+> **qualification****identifier**:[JP_Medical_Registration_Number_NamingSystem](NamingSystem-jp-medical-registration-number-namingsystem.md)/9999901**code**:医籍登録番号
 
 本実装ガイドへのご質問・ご指摘については、
 [GitHub Issue](https://github.com/jami-fhir-jp-wg/jp-core-v1x/issues)および
@@ -95,7 +95,7 @@ Profile: [JP Core Practitioner Profile](StructureDefinition-jp-practitioner.md)
       "identifier" : [
         {
           "system" : "http://jpfhir.jp/fhir/core/mhlw/IdSystem/medicalRegistrationNumber",
-          "value" : "999999-00001"
+          "value" : "9999901"
         }
       ],
       "code" : {

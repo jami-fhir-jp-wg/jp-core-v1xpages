@@ -29,7 +29,7 @@ Profile: [JP Core media Endoscopy Profile](StructureDefinition-jp-media-endoscop
 | | | | |
 | :--- | :--- | :--- | :--- |
 | - | **ContentType** | **Url** | **Creation** |
-| * | image/jpeg | [http://samplehospital.org/fhir/binary/A20230426001](https://simplifier.net/resolve?scope=jpfhir-terminology@1.4.0&canonical=http://samplehospital.org/fhir/binary/A20230426001) | 2023-04-26 |
+| * | image/jpeg | [http://samplehospital.org/fhir/binary/A20230426001](https://simplifier.net/resolve?scope=jpfhir-terminology@2.0.0&canonical=http://samplehospital.org/fhir/binary/A20230426001) | 2023-04-26 |
 
 本実装ガイドへのご質問・ご指摘については、
 [GitHub Issue](https://github.com/jami-fhir-jp-wg/jp-core-v1x/issues)および
